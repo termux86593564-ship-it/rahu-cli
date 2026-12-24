@@ -1,0 +1,76 @@
+{
+  "version": "1.3.2",
+  "channel": "https://t.me/rahuapk",
+  "brains": {
+    "tiktok": {
+      "name": "TikTok Downloader",
+      "file": "brains/tiktok_downloader.rahu.py",
+      "mode": "oneshot",
+      "cli_supported": true,
+      "desc": "TikTok ဗီဒီယို (Watermark မပါ), MP3 နှင့် Cover ပုံ ဒေါင်းရန်"
+    },
+    "yt_transcript": {
+      "name": "YT Playlist Transcript",
+      "file": "brains/yt_playlist_transcript.rahu.py",
+      "mode": "oneshot",
+      "cli_supported": true,
+      "desc": "YouTube Playlist တစ်ခုလုံး၏ စာသား (.md / .txt / .srt) ဆွဲထုတ်ရန်"
+    },
+    "compressor": {
+      "name": "Smart File Compressor",
+      "file": "brains/smart_compressor.rahu.py",
+      "mode": "file_tool",
+      "cli_supported": true,
+      "desc": "PDF, Word (.docx), ဓာတ်ပုံ နှင့် WAV များကို 100% Offline ချုံ့ရန်"
+    },
+    "tg_session": {
+      "name": "TG Session Creator",
+      "file": "brains/tg_session_creator.rahu.py",
+      "mode": "oneshot",
+      "cli_supported": true,
+      "desc": "Telegram Account Login ဝင်ပြီး Session ဖိုင် ဖန်တီးရန်"
+    },
+    "tg_poster": {
+      "name": "TG Video + Cover Poster",
+      "file": "brains/tg_video_poster.rahu.py",
+      "mode": "oneshot",
+      "cli_supported": true,
+      "desc": "Session (2GB) သို့ Bot (50MB) ဖြင့် Video + HD Cover + Text တင်ရန်"
+    },
+    "tg_dl": {
+      "name": "TG Link Downloader",
+      "file": "brains/tg_link_downloader.rahu.py",
+      "mode": "oneshot",
+      "cli_supported": true,
+      "desc": "Telegram Link ထည့်ရုံဖြင့် Video/File/Album 2GB ထိ Auto-Resume ဒေါင်းရန်"
+    },
+    "tg_movie_bot": {
+      "name": "TG Movie Bot Manager",
+      "file": "brains/tg_movie_bot_manager.rahu.py",
+      "mode": "migrator",
+      "cli_supported": true,
+      "desc": "Movie Bot ဗီဒီယို စာရင်းစစ် (CSV/TXT) နှင့် Channel ဆီ 0 MB Data ရွှေ့ရန်"
+    },
+    "tg_clean_bot": {
+      "name": "TG Clean & Logo Bot",
+      "file": "brains/tg_clean_logo_bot.rahu.py",
+      "mode": "daemon",
+      "cli_supported": true,
+      "desc": "Forward စာသန့် + ဓာတ်ပုံ Logo ကပ်ပြီး Channel ဆီ 24/7 ပြန်တင်မည့် Bot"
+    },
+    "tg_gemini_agent": {
+      "name": "TG Gemini Chat Agent",
+      "file": "brains/tg_gemini_chat_agent.rahu.py",
+      "mode": "daemon",
+      "cli_supported": true,
+      "desc": "Gemini 3.5 + Userbot ဖြင့် Emoji Art & Whitelist Auto-Reply + Sticker ပို့ရန်"
+    },
+    "py_lab": {
+      "name": "Python Terminal Lab",
+      "file": "brains/python_terminal_lab.rahu.py",
+      "mode": "oneshot",
+      "cli_supported": true,
+      "desc": "Python Code လေ့ကျင့်ရန် (Script + >>> REPL + မြန်မာလို Error Hint)"
+    }
+  }
+}
